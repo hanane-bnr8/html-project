@@ -1,0 +1,21 @@
+body{
+    max-width: 600px;
+    min-height: 100vh;
+    margin: 0 auto;
+    border-top: 0;
+    border-bottom: 0;
+    border-left: 1px solid black;
+    border-right:1px solid black;
+    padding: 10px;
+}
+#menu{width: 25vh; 
+height: 40vh;
+}
+#menu ,th,td{
+border: 1px solid rgb(105, 93, 93);
+}
+#message{
+    min-height: 200px;
+    min-width: 300px;
+    padding-top: 0px;
+}
